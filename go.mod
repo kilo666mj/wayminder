@@ -10,7 +10,7 @@ require (
 	github.com/oklog/ulid/v2 v2.1.2
 	github.com/pgvector/pgvector-go v0.4.1
 	github.com/pgvector/pgvector-go/pgx v0.4.1
-	go.michaelspost.com/mcpkit v0.2.0
+	go.michaelspost.com/mcpkit v0.2.1
 )
 
 require (
